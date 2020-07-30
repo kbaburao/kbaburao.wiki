@@ -1,16 +1,15 @@
 
 Hey 👋 ,I'm Babu Rao!
 
-     Hi, I'm Babu Rao Kuntam, currently working as a Trainer for  **Data Scientist / Data Analyst / Machine Learning Researcher** and Data Science Consultant.
-
-I come with an extensive experience of working in Data Science related field.
+Hi, I'm Babu Rao Kuntam, currently working as a Trainer and Consultant for Data Science /Machine Learning Researcher . I come with an extensive experience of working in Data Science related field.
 
 Things I'm good at fire
+
 **Languages:** R,Python,sql,spark
 
 **Libraries & Tools:** AWS S3, Lambda Functions, NumPy, Pandas, Scikit-Learn, SciPy, Matplotlib,Keras, JIRA.
 
-**Repository: ** Git, anaconda,Jupyter, Spyder, Pycharm
+**Repository:** Git, anaconda,Jupyter, Spyder, Pycharm
 
 **Web Frameworks:** Flask, Django
 
